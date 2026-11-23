@@ -2,6 +2,12 @@
 
 Um painel web responsivo para organizar tarefas acadêmicas, acompanhar prazos e visualizar o progresso dos estudos. Desenvolvido com HTML, CSS e JavaScript puro, sem dependências de frameworks.
 
+## Demonstração
+
+A imagem abaixo apresenta a interface do StudyFlow em um dispositivo móvel, com tarefas de exemplo, filtros por matéria e status, prioridades e indicadores de progresso.
+
+![Demonstração do StudyFlow](studyflow-demonstracao.png)
+
 ## Funcionalidades
 
 - Cadastro, edição e exclusão de tarefas.
@@ -42,6 +48,7 @@ painel-organizacao-estudos/
 ├── index.html
 ├── style.css
 ├── script.js
+├── studyflow-demonstracao.png
 └── README.md
 ```
 
@@ -52,6 +59,12 @@ As tarefas são salvas no armazenamento local (`localStorage`) do navegador util
 ## English
 
 StudyFlow is a responsive web dashboard for managing academic tasks, tracking due dates, and monitoring study progress. It is built with plain HTML, CSS, and JavaScript, with no framework dependencies.
+
+### Demo
+
+The screenshot below shows the StudyFlow mobile interface with sample tasks, subject and status filters, priorities, and progress indicators.
+
+![StudyFlow demo](studyflow-demonstracao.png)
 
 ### Features
 
