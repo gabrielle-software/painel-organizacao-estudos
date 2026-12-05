@@ -94,4 +94,4 @@ Tasks are stored locally in the browser using `localStorage`. No data is sent to
 
 **Author:** Gabrielle Sousa  
 **Portfolio:** [GitHub profile](https://github.com/gabrielle-software)  
-**LinkedIn:** [Gabrielle Sousa](https://www.linkedin.com/in/gabrielle-sousa-lima/)
+**LinkedIn:** [Gabrielle Sousa](https://www.linkedin.com/in/gabrielle-lima-895493323/)
